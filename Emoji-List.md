@@ -1,3 +1,5 @@
+総絵文字数1369個。2018/12/10 18:45更新
+
 |絵文字|名前|絵文字|名前|
 |:-:|:-:|:-:|:-:|
 |![imp](https://raw.githubusercontent.com/jaoafa/jao-Minecraft-Server/master/emojis/imp.png)|imp|![inbox_tray](https://raw.githubusercontent.com/jaoafa/jao-Minecraft-Server/master/emojis/inbox_tray.png)|inbox_tray|
