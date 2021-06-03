@@ -37,6 +37,6 @@ Issue ページの右上あたりに `New issue` という緑色のボタンが�
 ![issueの作成](https://i.imgur.com/uANOcjA.png)
 
 `Title` に簡単なバグ報告・要望のタイトル、`Leave a comment` に具体的に説明した内容を記入してください。  
-`Leave a comment` では Markdown 記法が使え、また画像などもアップロードできます。
+`Leave a comment` では Markdown 記法が使え、また画像などもアップロードできます。詳しくは [こちら](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) をご覧ください。
 
 確認後、 緑色のボタン `Submit new issue` で issue を投稿してください。
