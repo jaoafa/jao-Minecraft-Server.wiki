@@ -3,18 +3,20 @@
 - 「イシュー (issue)」とは、 バグなどの問題点を開発者に伝えたり新機能の提案をする場所、またはそのシステムのことを指します。
 - 「リポジトリ (repository)」とは、そのアプリケーションなどのプロジェクトのソースコードなどがある場所のことを指します。例えば `MyMaid4` や `jaoweb` などです。
 
-MyMaid4以外のリポジトリは以下の通りです。
+MyMaid4 以外のリポジトリは以下の通りです。
 
-- [jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server): jao Minecraft Server総合リポジトリ
-- [jaoafa/jaoweb](https://github.com/jaoafa/jaoweb): `jaoafa.com` Webサイトのリポジトリ
-- [jaoafa/jaoweb-docs](https://github.com/jaoafa/jaoweb-docs): `jaoafa.com` Webサイトの記事リポジトリ
-- [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraftサーバリソースパックのリポジトリ
+- [jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server): jao Minecraft Server 総合リポジトリ
+- [jaoafa/jaoweb](https://github.com/jaoafa/jaoweb): `jaoafa.com` Web サイトのリポジトリ
+- [jaoafa/jaoweb-docs](https://github.com/jaoafa/jaoweb-docs): `jaoafa.com` Web サイトの記事リポジトリ
+- [jaoafa/jMS-Resource-Pack](https://github.com/jaoafa/jMS-Resource-Pack): Minecraft サーバリソースパックのリポジトリ
 - [jaoafa/JDA-VCSpeaker](https://github.com/jaoafa/JDA-VCSpeaker): `#vc` の読み上げをする `VCSpeaker` のリポジトリ
 
 **GitHub アカウントがない場合は jao Minecraft Server 内で `/bug` コマンドを実行してバグ報告を行ってください。GitHub アカウントがある場合はなるべく Issue での報告をお願いします**  
-Issueをどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)のIssuesに作成して下さい。
+Issue をどこのリポジトリに作ればいいか微妙な場合は、[jaoafa/jao-Minecraft-Server](https://github.com/jaoafa/jao-Minecraft-Server)の Issues に作成して下さい。
 
-## 1. リポジトリのページにアクセスし、Issue一覧ページを開きます
+## 1. リポジトリのページにアクセスし、Issue 一覧ページを開きます
+
+ここでは、 `jaoafa/MyMaid4` へ issue を作成するとして解説します。
 
 ![リポジトリページ](https://i.imgur.com/DM8Z1tf.png)
 
@@ -30,7 +32,7 @@ Issue ページの右上あたりに `New issue` という緑色のボタンが�
 そうすると、Issue のテンプレート選択ページが開きます。  
 目的に合った Issue テンプレートを選択しましょう。
 
-![issueテンプレートの選択](https://i.imgur.com/7vQqhP2.png)  
+![issueテンプレートの選択](https://i.imgur.com/7vQqhP2.png)
 
 `Get Started`ボタンを押して選択すると、Issue の作成ページが開きます。
 
